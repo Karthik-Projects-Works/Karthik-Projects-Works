@@ -23,7 +23,7 @@
 
 <div align="center">
 
-**[See ClutchCart →](https://clutchcart.in)** &nbsp;·&nbsp; **[Try the demo store →](https://shop.clutchcart.in/demosupermarket)**
+🌐 **[clutchcode.in](https://clutchcode.in)** &nbsp;·&nbsp; 🛒 **[clutchcart.in](https://clutchcart.in)** &nbsp;·&nbsp; ▶️ **[Try the ClutchCart demo store](https://shop.clutchcart.in/demosupermarket)**
 
 </div>
 
