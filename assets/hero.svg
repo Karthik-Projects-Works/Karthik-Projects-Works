@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-label="Karthik T, Senior .NET Engineer and Founder of Clutch Code">
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.l{animation:in .6s ease both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.p{animation:p 1.8s ease-in-out infinite}@keyframes p{50%{opacity:.3}}
+.f{stroke-dasharray:6 10;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-16}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1e293b"/></pattern></defs>
+<rect width="1000" height="400" rx="18" fill="#080c16"/><rect width="1000" height="400" rx="18" fill="url(#d)"/>
+<rect x=".75" y=".75" width="998.5" height="398.5" rx="17" fill="none" stroke="#243047" stroke-width="1.5"/>
+<g class="s">
+<circle class="p" cx="56" cy="59" r="6" fill="#34d399"/>
+<text class="m" x="74" y="64" font-size="14" fill="#34d399" letter-spacing="2">AVAILABLE FOR REMOTE CONTRACTS</text>
+<text class="l" x="48" y="152" font-size="76" font-weight="800" fill="#f8fafc" letter-spacing="-2">Karthik T</text>
+<text class="l" style="animation-delay:.25s" x="50" y="200" font-size="27" font-weight="600" fill="url(#g)">Senior .NET Engineer</text>
+<text class="l" style="animation-delay:.4s" x="50" y="235" font-size="21" fill="#94a3b8">Founder of Clutch Code</text>
+<text class="l" style="animation-delay:.6s" x="50" y="304" font-size="23" fill="#e2e8f0">I build backends that move money,</text>
+<text class="l" style="animation-delay:.75s" x="50" y="336" font-size="23" fill="#e2e8f0">and products that run businesses.</text>
+</g>
+<path class="f" d="M775 112V150M775 206V244" stroke="url(#g)" stroke-width="2" fill="none"/>
+<g class="m" font-size="15" text-anchor="middle"><g class="l" style="animation-delay:0.5s"><rect x="645" y="56" width="260" height="56" rx="12" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".7"/><text x="775" y="81" fill="#f1f5f9">POST /api/payments</text><text x="775" y="99" font-size="11" fill="#a78bfa">request</text></g><g class="l" style="animation-delay:0.85s"><rect x="645" y="150" width="260" height="56" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-opacity=".7"/><text x="775" y="175" fill="#f1f5f9">.NET 10</text><text x="775" y="193" font-size="11" fill="#60a5fa">clean architecture</text></g><g class="l" style="animation-delay:1.2s"><rect x="645" y="244" width="260" height="56" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".7"/><text x="775" y="269" fill="#f1f5f9">PostgreSQL + Redis</text><text x="775" y="287" font-size="11" fill="#22d3ee">200 OK</text></g><circle r="5" fill="#34d399"><animateMotion dur="2.4s" repeatCount="indefinite" path="M775 112V150"/></circle>
+<circle r="5" fill="#34d399"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M775 206V244"/></circle>
+<text x="775" y="352" font-size="12" fill="#64748b">millions of requests / day, in fintech</text>
+</g></svg>
