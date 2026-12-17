@@ -13,19 +13,42 @@
 
 ## 👋 The 10-second version
 
-| **6+ years** | **Millions** | **4× faster** | **4 products** |
+| **6+ years** | **Millions** | **4× faster** | **5 products** |
 |:---:|:---:|:---:|:---:|
 | shipping .NET software | of requests a day on fintech services I worked on | releases, after CI/CD work | being built at Clutch Code |
 
 ## 🚀 What I'm building
 
-<img src="assets/products.svg" width="100%" alt="ClutchCart, e-commerce for supermarkets, in trial with 3 stores. ClutchWorks, multi-tenant ERP. ClutchLead, multi-tenant CRM. ClutchReach, WhatsApp marketing platform." />
+<img src="assets/products.svg" width="100%" alt="ClutchCart, e-commerce for supermarkets, in trial with 3 stores. ClutchBooks, offline-first billing and POS. ClutchWorks, multi-tenant ERP. ClutchLead, multi-tenant CRM. ClutchReach, WhatsApp marketing platform." />
 
 <div align="center">
 
 **[See ClutchCart →](https://clutchcart.in)** &nbsp;·&nbsp; **[Try the demo store →](https://shop.clutchcart.in/demosupermarket)**
 
 </div>
+
+## 🧪 More things I've engineered
+
+Most of this lives in private repositories. Happy to walk you through any of it on a call.
+
+| Project | What it does | Built with |
+|---|---|---|
+| 💳 **PayEngine** | Multi-merchant UPI payments: dynamic QR, payment verification, HMAC-signed webhooks with retries | `.NET` `Android` `React` `Docker` |
+| 🏷️ **Product Master** | Canonical product database for Indian retail, with GTIN/barcode verification | `.NET 10` `PostgreSQL` `Redis` `Python` `React 19` |
+| 🤖 **AI Customer Support SaaS** | WhatsApp campaigns plus 24/7 AI support with human takeover | `.NET 10` `React 19` `PostgreSQL` `Redis` `Llama` |
+| 🎓 **Multi-tier LMS** | Student registration, fee management and admin dashboards | `.NET 10` `Angular 20` `SQL Server` `Clean Architecture` `DDD` |
+| 🛍️ **E-commerce PWA platform** | Multi-tenant online stores, and the groundwork for ClutchCart | `.NET` `Clean Architecture` `PWA` |
+
+## 🎨 Web & 3D work
+
+| Project | What it is | Built with |
+|---|---|---|
+| 🏢 **[Clutch Code](https://clutchcode.in)** | My company's website | Web, motion design |
+| 📸 **[SnapHunter](https://snaphunnter.in)** | Wedding and event photography site | `Next.js` |
+| 🛒 **[Extra Hypermarket](https://extrahypermarket.vercel.app)** | Website for a hypermarket | Web |
+| 🏭 **Industrial B2B website** | 3D site for a metal coating company in the UAE | `Next.js 16` `Three.js` `GSAP` |
+| 🧊 **FreshMart 3D** | Interactive 3D supermarket experience | `React` `Three.js` `Spline` `GSAP` |
+| 👨‍💻 **[Portfolio](https://karthikt.vercel.app)** | My interactive portfolio | Web, motion design |
 
 ## 🧠 How a system of mine fits together
 
@@ -47,9 +70,11 @@ flowchart LR
 
 | | |
 |---|---|
-| **Backend** | `C#` `.NET 10` `ASP.NET Core` `EF Core` `Microservices` `CQRS` `SignalR` `WPF` |
+| **Backend** | `C#` `.NET 10` `ASP.NET Core` `EF Core` `Microservices` `CQRS` `SignalR` `Python` |
 | **Data** | `SQL Server` `PostgreSQL` `PostGIS` `Redis` `MySQL` |
-| **Frontend** | `React 19` `TypeScript` `Next.js` `Vite` `Tailwind CSS` |
+| **Frontend** | `React 19` `Angular 20` `TypeScript` `Next.js` `Vite` `Tailwind CSS` |
+| **Desktop** | `WPF` `MVVM` `SQLite` `Offline-first sync` |
+| **3D & Motion** | `Three.js` `React Three Fiber` `GSAP` `Framer Motion` |
 | **Cloud & DevOps** | `Azure` `Amazon EKS` `Docker` `GitHub Actions` `Jenkins` `Octopus Deploy` |
 | **Quality** | `xUnit` `Testcontainers` `OpenTelemetry` `SonarCloud` `Snyk` |
 
@@ -60,7 +85,7 @@ flowchart LR
 
 <br/>
 
-Building ClutchCart, ClutchWorks, ClutchLead and ClutchReach, and delivering freelance work: a cloud-hosted LMS on Azure and production websites including [SnapHunter](https://snaphunnter.in/) and [Extra Hypermarket](https://extrahypermarket.vercel.app/).
+Building ClutchCart, ClutchBooks, ClutchWorks, ClutchLead and ClutchReach, and delivering freelance work: a cloud-hosted LMS on Azure and production websites including [SnapHunter](https://snaphunnter.in/) and [Extra Hypermarket](https://extrahypermarket.vercel.app/).
 
 </details>
 
